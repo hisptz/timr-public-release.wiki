@@ -59,6 +59,7 @@ Once the devices are successfully connected:
 - Data lists affected by sync are configured to refresh automatically, but this is not always guaranteed. You may need to refresh manually.
 - **Only the main device** can create or end a session. Connecting devices can only edit the session.
 - Ensure that connecting devices do not have active sessions before joining the main device.
+- This implementation increases the app bundle size. We are looking into how to optimize this
 
 This feature is a work in progress, and feedback is welcome to improve its functionality!
 
